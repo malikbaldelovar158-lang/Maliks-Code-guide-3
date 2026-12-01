@@ -59,8 +59,6 @@ if (importedImage) {
 
 if (exampleButton && buttonMessage) {
     exampleButton.addEventListener("click", () => {
-        buttonMessage.textContent = "Nice work! You made the button respond! 🎉";
-        exampleButton.textContent = "Try again!";
-        exampleButton.setAttribute("aria-pressed", "true");
+        window.location.href = "https://jonathanbassedas.github.io/halloween/";
     });
 }
